@@ -1,0 +1,26 @@
+[tool.poetry]
+name = "cablebus-ridership-forecasting"
+version = "0.1.0"
+description = "Short-term ridership forecasting for Mexico City's Cablebús system comparing SARIMA, LightGBM, and Prophet."
+authors = ["Diego Paez"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = ">=3.10,<3.13"
+numpy = "^1.24.0"
+pandas = "^2.0.0"
+scikit-learn = "^1.2.0"
+lightgbm = "^4.0.0"
+optuna = "^3.2.0"
+statsmodels = "^0.14.0"
+prophet = "^1.1.0"
+torch = "^2.0.0"
+matplotlib = "^3.7.0"
+seaborn = "^0.12.0"
+jupyter = "^1.0.0"
+pmdarima = "^2.1.1"
+blackcellmagic = "^0.0.3"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
